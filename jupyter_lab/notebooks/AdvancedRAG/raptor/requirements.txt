@@ -6,6 +6,6 @@ sentence-transformers==2.2.2
 tenacity==8.2.3
 tiktoken==0.5.1 
 torch
-transformers==4.38.1
+transformers==5.10.1
 umap-learn==0.5.5
 urllib3==1.26.6 
